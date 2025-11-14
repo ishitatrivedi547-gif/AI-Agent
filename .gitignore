@@ -1,0 +1,12 @@
+# Root-level venv
+venv/
+
+# Inner project venv
+Customer_support_agent/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env

@@ -1,0 +1,29 @@
+Q: How can I reset my password?
+A: You can reset your password by clicking on the "Forgot Password" link on the login page. Follow the instructions sent to your registered email address to create a new password.
+
+Q: How do I contact customer support?
+A: You can reach our customer support team by emailing support@example.com or by calling 1800-123-456. Our support hours are Monday to Friday, 9 AM to 6 PM.
+
+Q: How long does it take to get a response from customer support?
+A: We typically respond within 24 hours during business days. For urgent issues, please call our helpline for faster assistance.
+
+Q: Can I update my registered email address?
+A: Yes, you can update your registered email by going to Account Settings > Personal Information and editing your email address. You will receive a verification link to confirm the change.
+
+Q: What should I do if my order has not arrived?
+A: If your order hasn’t arrived within the estimated delivery time, please check your order status under “My Orders.” If it still shows pending, contact our support team with your order ID.
+
+Q: How can I request a refund?
+A: Refunds can be requested by filling out the Refund Request Form available on our website or by contacting support. Refunds are typically processed within 7–10 business days.
+
+Q: Do you offer live chat support?
+A: Yes, we offer live chat support from Monday to Friday, between 10 AM and 5 PM. You can access it from the bottom-right corner of our website.
+
+Q: Is my personal information secure?
+A: Yes. We use industry-standard encryption and security protocols to protect your personal and payment information.
+
+Q: Can I cancel my order after placing it?
+A: Orders can be canceled within 2 hours of placement by visiting your “My Orders” page. After that, please contact customer support for manual cancellation.
+
+Q: What payment methods do you accept?
+A: We accept all major credit cards, debit cards, UPI, and PayPal. Payments are processed through secure gateways to ensure your safety.
